@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Outer Dark Circle -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M12,12m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+
+    <!-- Game Controller Body (Adjusted to fit inside circle) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,10c0,-1.1 -0.9,-2 -2,-2H8C6.9,8 6,8.9 6,10v4c0,1.1 0.9,2 2,2h8c1.1,0 2,-0.9 2,-2V10z" />
+
+    <!-- D-Pad (Teal) -->
+    <path
+        android:fillColor="#4B7B82"
+        android:pathData="M10,11.5h-1v-1h-1v1h-1v1h1v1h1v-1h1v-1z" />
+
+    <!-- Action Buttons (Green) -->
+    <path
+        android:fillColor="#6A8E23"
+        android:pathData="M14.5,10.5c0.4,0 0.7,-0.3 0.7,-0.7s-0.3,-0.7 -0.7,-0.7s-0.7,0.3 -0.7,0.7S14.1,10.5 14.5,10.5z M16,12c0.4,0 0.7,-0.3 0.7,-0.7s-0.3,-0.7 -0.7,-0.7s-0.7,0.3 -0.7,0.7S15.6,12 16,12z M14.5,13.5c0.4,0 0.7,-0.3 0.7,-0.7s-0.3,-0.7 -0.7,-0.7s-0.7,0.3 -0.7,0.7S14.1,13.5 14.5,13.5z M13,12c0.4,0 0.7,-0.3 0.7,-0.7s-0.3,-0.7 -0.7,-0.7s-0.7,0.3 -0.7,0.7S12.6,12 13,12z" />
+</vector>
